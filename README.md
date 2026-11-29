@@ -184,9 +184,9 @@ For future use
 
 ### ✨ My Recent Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#3](https://github.com/Sozhan308/virtual-universe-26/issues/3) in [Sozhan308/virtual-universe-26](https://github.com/Sozhan308/virtual-universe-26)
-2. 💪 Opened PR [#2](https://github.com/Sozhan308/virtual-universe-26/pull/2) in [Sozhan308/virtual-universe-26](https://github.com/Sozhan308/virtual-universe-26)
-3. ❗ Opened issue [#1](https://github.com/Sozhan308/virtual-universe-26/issues/1) in [Sozhan308/virtual-universe-26](https://github.com/Sozhan308/virtual-universe-26)
+1. 💪 Opened PR [#63329](https://github.com/is-a-dev/register/pull/63329) in [is-a-dev/register](https://github.com/is-a-dev/register)
+2. 🎉 Merged PR [#3](https://github.com/Sozhan308/sozhan308.github.io/pull/3) in [Sozhan308/sozhan308.github.io](https://github.com/Sozhan308/sozhan308.github.io)
+3. 💪 Opened PR [#3](https://github.com/Sozhan308/sozhan308.github.io/pull/3) in [Sozhan308/sozhan308.github.io](https://github.com/Sozhan308/sozhan308.github.io)
 <!--END_SECTION:activity-->
 
 
