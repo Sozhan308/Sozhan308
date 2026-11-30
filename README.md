@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 
 <p align="left"><a href="https://www.linkedin.com/in/sozhan-natarajan" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://twitter.com/sozhan308" target="_blank"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=X&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.reddit.com/user/sozhan803" target="_blank"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://github.com/Sozhan308" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://sozhan308.github.io" target="_blank"><img src="https://img.shields.io/badge/Website-sozhan308.github.io-0e75b6?style=for-the-badge&logo=astro&logoColor=white" height="28" style="margin-right: 4px"></a></p>
 
-🌐 **Portfolio & writing:** [sozhan308.github.io](https://sozhan308.github.io) · [Projects](https://sozhan308.github.io/projects/) · [Writing](https://sozhan308.github.io/writing/) · [Notes](https://sozhan308.github.io/notes/) · [Now](https://sozhan308.github.io/now/)
+🌐 **Portfolio & writing:** [sozhan.is-a.dev](https://sozhan.is-a.dev/) · [Projects](https://sozhan308.github.io/projects/) · [Writing](https://sozhan308.github.io/writing/) · [Notes](https://sozhan308.github.io/notes/) · [Now](https://sozhan308.github.io/now/)
 
 👨‍💻 About Me
 
@@ -42,7 +42,7 @@ My focus is on building AI systems that are reliable, observable, scalable, and 
 
 ### 🚀 Featured Projects
 
-Case studies and write-ups live on my site, [sozhan308.github.io](https://sozhan308.github.io).
+Case studies and write-ups live on my site, [sozhan.is-a.dev](https://sozhan.is-a.dev/).
 
 | Project | What it is |
 |:--|:--|
