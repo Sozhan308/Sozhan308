@@ -184,9 +184,9 @@ For future use
 
 ### ✨ My Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#63609](https://github.com/is-a-dev/register/pull/63609) in [is-a-dev/register](https://github.com/is-a-dev/register)
-2. 🎉 Merged PR [#63329](https://github.com/is-a-dev/register/pull/63329) in [is-a-dev/register](https://github.com/is-a-dev/register)
-3. 💪 Opened PR [#63329](https://github.com/is-a-dev/register/pull/63329) in [is-a-dev/register](https://github.com/is-a-dev/register)
+1. 🎉 Merged PR [#5](https://github.com/Sozhan308/sozhan308.github.io/pull/5) in [Sozhan308/sozhan308.github.io](https://github.com/Sozhan308/sozhan308.github.io)
+2. 💪 Opened PR [#5](https://github.com/Sozhan308/sozhan308.github.io/pull/5) in [Sozhan308/sozhan308.github.io](https://github.com/Sozhan308/sozhan308.github.io)
+3. 💪 Opened PR [#63609](https://github.com/is-a-dev/register/pull/63609) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!--END_SECTION:activity-->
 
 
